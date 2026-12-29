@@ -108,7 +108,7 @@ export default function HardwareUpdatePreview({
                   font-size:13px;
                 "
               >
-                HARDWARE ${index + 1}
+                HARDWARE UPDATE
               </td>
             </tr>
 
@@ -275,7 +275,7 @@ Cycle Count: ${item.cycleCount}
         {records.map((item, index) => (
           <div className="excel-section" key={item.id}>
             <div className="excel-section-title">
-              HARDWARE {index + 1}
+              HARDWARE UPDATE
             </div>
 
             <div className="excel-grid">
