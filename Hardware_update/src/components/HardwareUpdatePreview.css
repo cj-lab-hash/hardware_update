@@ -1,0 +1,203 @@
+.preview-page {
+  min-height: 100vh;
+  background: #f3f6fa;
+  padding: 25px;
+}
+
+.preview-toolbar {
+  max-width: 1000px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.preview-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.preview-toolbar button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.preview-toolbar .preview-email {
+  background: #2563eb;
+  color: white;
+}
+
+.excel-document {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  box-shadow: 0 4px 20px #00000012;
+}
+
+.document-heading {
+  text-align: center;
+  border-bottom: 3px solid #1e293b;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.document-heading h1 {
+  font-size: 24px;
+  margin: 0;
+  color: #1e293b;
+}
+
+.document-heading p {
+  margin: 8px 0 0;
+  color: #64748b;
+}
+
+.document-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+
+.excel-section {
+  border: 1px solid #64748b;
+  margin-bottom: 25px;
+  break-inside: avoid;
+}
+
+.excel-section-title {
+  background: #dbeafe;
+  padding: 9px 15px;
+  font-weight: bold;
+  border-bottom: 1px solid #64748b;
+}
+
+.excel-grid {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+}
+
+.excel-category {
+  background: #e2e8f0;
+  border-right: 1px solid #64748b;
+  border-bottom: 1px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.excel-category.transfer {
+  background: #d1fae5;
+}
+
+.excel-fields {
+  min-width: 0;
+}
+
+.excel-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  min-height: 38px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.excel-row:last-child {
+  border-bottom: none;
+}
+
+.excel-row label {
+  padding: 10px;
+  background: #f8fafc;
+  border-right: 1px solid #cbd5e1;
+  font-size: 13px;
+}
+
+.excel-value {
+  padding: 10px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.excel-row input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  padding: 10px;
+  background: #fffef0;
+  color: #1e293b;
+  outline-offset: -2px;
+}
+
+.excel-row input:focus {
+  outline: 2px solid #2563eb;
+}
+
+@media (max-width: 650px) {
+  .preview-page {
+    padding: 10px;
+  }
+
+  .excel-document {
+    padding: 12px;
+  }
+
+  .preview-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .excel-grid {
+    grid-template-columns: 95px 1fr;
+  }
+
+  .excel-row {
+    grid-template-columns: 110px 1fr;
+  }
+
+  .excel-category,
+  .excel-row label,
+  .excel-value {
+    font-size: 11px;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .preview-page {
+    padding: 0;
+    background: white;
+  }
+
+  .preview-toolbar {
+    display: none;
+  }
+
+  .excel-document {
+    box-shadow: none;
+    max-width: none;
+    padding: 0;
+  }
+
+  .excel-row input {
+    background: white;
+  }
+
+  .excel-section {
+    break-inside: avoid;
+  }
+
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}
